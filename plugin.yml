@@ -1,0 +1,22 @@
+name: Pasiekimai
+version: 1.0.0
+main: lt.kodari.pasiekimai.PasiekimaiPlugin
+api-version: '1.20'
+author: Kodari
+description: Minecraft pasiekimų ir kreditų sistema
+softdepend: [TAB]
+commands:
+  pasiekimai:
+    description: Atidaro pasiekimų meniu
+    usage: /pasiekimai [shop|credits]
+    aliases: [achievements, ach]
+  duotikreditu:
+    description: Suteikia žaidėjui kreditų
+    usage: /duotikreditu <žaidėjas> <kiekis>
+    permission: pasiekimai.admin
+    permission-message: '§5✦ §dPasiekimai §8» §7Neturi teisės naudoti šios komandos.'
+
+permissions:
+  pasiekimai.admin:
+    description: Leidžia suteikti žaidėjams kreditų
+    default: op

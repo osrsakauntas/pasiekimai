@@ -1,0 +1,78 @@
+balance-version: 2
+reward-default: 3
+
+reward-values:
+  easy: 2
+  medium: 3
+  hard: 6
+  expert: 10
+
+reward-difficulty:
+  easy:
+    - 'minecraft:story/root'
+    - 'minecraft:story/mine_stone'
+    - 'minecraft:story/upgrade_tools'
+    - 'minecraft:story/obtain_iron'
+    - 'minecraft:story/smelt_iron'
+    - 'minecraft:adventure/root'
+    - 'minecraft:adventure/kill_a_mob'
+    - 'minecraft:adventure/sleep_in_bed'
+    - 'minecraft:adventure/trade'
+  hard:
+    - 'minecraft:story/obtain_armor'
+    - 'minecraft:story/iron_tools'
+    - 'minecraft:story/deflect_arrow'
+    - 'minecraft:story/form_obsidian'
+    - 'minecraft:story/mine_diamond'
+    - 'minecraft:story/shiny_gear'
+    - 'minecraft:story/enchant_item'
+    - 'minecraft:story/cure_zombie_villager'
+    - 'minecraft:adventure/voluntary_exile'
+    - 'minecraft:adventure/ol_betsy'
+    - 'minecraft:adventure/hero_of_the_village'
+    - 'minecraft:adventure/throw_trident'
+    - 'minecraft:adventure/shoot_arrow'
+    - 'minecraft:adventure/summon_iron_golem'
+    - 'minecraft:adventure/adventuring_time'
+    - 'minecraft:adventure/whos_the_pillager_now'
+    - 'minecraft:adventure/very_very_frightening'
+    - 'minecraft:adventure/sniper_duel'
+    - 'minecraft:adventure/bullseye'
+    - 'minecraft:adventure/surge_protector'
+    - 'minecraft:adventure/avoid_vibration'
+    - 'minecraft:adventure/play_jukebox_in_meadows'
+    - 'minecraft:adventure/lightning_rod_with_villager_no_fire'
+    - 'minecraft:adventure/craft_a_new_look'
+    - 'minecraft:adventure/lighten_up'
+    - 'minecraft:adventure/under_lock_and_key'
+    - 'minecraft:adventure/revaulting'
+    - 'minecraft:adventure/blowback'
+    - 'minecraft:adventure/who_needs_rockets'
+    - 'minecraft:adventure/heart_transplanter'
+    - 'minecraft:adventure/brush_armadillo'
+    - 'minecraft:adventure/salvage_sherd'
+    - 'minecraft:adventure/crafters_crafting_crafters'
+    - 'minecraft:adventure/minecraft_trials'
+    - 'minecraft:adventure/overoverkill'
+  expert:
+    - 'minecraft:adventure/arbalistic'
+    - 'minecraft:adventure/two_birds_one_arrow'
+    - 'minecraft:adventure/surprise_hero'
+    - 'minecraft:adventure/trim_with_all_exclusive_armor_patterns'
+
+style-version: 1
+
+menu:
+  main-title: '&5✦ &fPasiekimų centras'
+  title: '&5✦ &fPasiekimai'
+  shop-title: '&5✦ &fVardo spalvos'
+  credits-title: '&5✦ &fTavo kreditai'
+
+messages:
+  prefix: '&5✦ &dPasiekimai &8» &7'
+  achievement-completed: '&7Įvykdytas pasiekimas: &f%achievement%&7. &d+ &f%credits% kreditų&7.'
+  not-enough-credits: '&7Nepakanka kreditų. Reikia: &f%price% kreditų&7.'
+  cosmetic-purchased: '&7Įsigyta vardo spalva: &f%cosmetic% &7už &f%price% kreditų&7.'
+  cosmetic-enabled: '&7Įjungta vardo spalva: &f%cosmetic%&7.'
+  cosmetic-disabled: '&7Išjungta vardo spalva: &f%cosmetic%&7.'
+  credits: '&7Tavo kreditai: &f%credits%&7.'
